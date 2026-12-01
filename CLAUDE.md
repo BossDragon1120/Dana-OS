@@ -25,6 +25,7 @@ Read this before doing anything for me in a Claude session that touches my repos
 | A podcast episode note | Learn & Reflect | `podcasts/<show>/YYYY-MM-DD-<episode>.md` |
 | An idea for an agent | Learn & Reflect | a row in `agent-ideas.md` |
 | A TikTok skill or agent | Little Panda Studio | `skills/<name>/` or `agents/<name>.md` |
+| A shortlist of video ideas | Little Panda Studio | `ideas/YYYY-MM-DD-picks.md` |
 | A finished video (script, caption, TikTok link) | Little Panda Studio | `episodes/<series>/YYYY-MM-DD-NNN-<slug>.md` |
 | A new skill or agent that fits nowhere | Dana-OS | `skills/` or `agents/`, then add it to the registry |
 | A recurring task | Dana-OS | `routines/<name>.md` |
@@ -32,7 +33,7 @@ Read this before doing anything for me in a Claude session that touches my repos
 ## Naming
 - Files and folders: `kebab-case`. Dated files start with `YYYY-MM-DD` (or `YYYY-MM` for books).
 - Skills: `<series-or-domain>-<job>` (e.g. `deal-decoded-script`, `podcast-polish`).
-- Agents: named for the role (e.g. `deal-decoded-scout`, `learning-notes-intake`).
+- Agents: named for the role (e.g. `deal-decoded-scout`, `topic-picker`).
 - M&A and integration skills and agents keep standard M&A terms in their name or description (status update, RAID log, exec brief, dependency mapper, stakeholder comms), even if they also get a character name.
 - Repos: `Title-Case-With-Hyphens`.
 

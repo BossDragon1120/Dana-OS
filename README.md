@@ -50,7 +50,7 @@ Everything I learn and make is filed under one of five tracks:
  │ books · podcasts · glossary          │  able    │                              │
  │ threads · agent ideas                │ moments" │ episodes/  (finished work,   │
  └──────────────────┬───────────────────┘          │  each with its TikTok link)  │
-                    └── learning-notes-intake ────▶└──────────────┬───────────────┘
+                    └── topic-picker + hooks ─────▶└──────────────┬───────────────┘
                                                                   └──▶ TikTok
  agent-ideas.md ──▶ registry.md (💡 → 🛠️ → ✅) ──▶ new skills/agents in a package repo
 ```
