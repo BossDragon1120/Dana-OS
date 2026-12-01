@@ -14,6 +14,7 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 | `ai-vocab-script` | Little Panda | AI | One AI term per video, plain language | 🛠️ | — |
 | `ai-vocab-slides` | Little Panda | AI | AI Vocab slides, Golden Gate Bridge photography | 🛠️ | — |
 | [`course-explainer-video`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/course-explainer-video) | Little Panda | All | Silent 1080×1920 explainer from notes: frosted panel, one animated diagram per idea | ✅ | ⚠️ not installed |
+| [`engagement-report`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/engagement-report) | Little Panda | All | Tested script that joins TikTok metrics with episode headers and cuts engagement by any field | ✅ | ⚠️ not installed |
 | [`tiktok-hook`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/tiktok-hook) | Little Panda | All | 2–3 hook options per idea (spoken line + on-screen text), checked for truth and payoff, one recommended | ✅ | ⚠️ not installed |
 | `course-explainer-script` | Little Panda | All | Key ideas from a course module | 🛠️ | — |
 | `course-explainer-slides` | Little Panda | All | Course Explainer slides | 🛠️ | — |
@@ -33,9 +34,9 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 |---|---|---|---|---|---|
 | [`deal-decoded-scout`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/deal-decoded-scout.md) | Little Panda | M&A | Finds new $1B+ deals each weekday, scripts and renders up to 2 | 🔁 | [routine](routines/deal-decoded-scout.md) |
 | [`topic-picker`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/topic-picker.md) | Little Panda | All | Suggests the 3–5 best video ideas from finished notes, with hooks; makes only the ones I pick. Replaced `learning-notes-intake` | ✅ (waiting on notes) | [routine](routines/topic-picker.md) |
-| `video-assembler` | Little Panda | All | Slides + my voiceover → finished MP4 | 🛠️ | — |
+| [`video-producer`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/video-producer.md) | Little Panda | All | From an idea I picked to a filed episode: hook, render, my voiceover, final MP4, episode file. Replaced `video-assembler` | ✅ | On request |
 | `tiktok-poster` | Little Panda | All | Posts approved videos | 💡 | — |
-| `engagement-tracker` | Little Panda | All | Learns what works and feeds it back to inputs | 💡 | — |
+| [`engagement-analyst`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/engagement-analyst.md) | Little Panda | All | Weekly: what's working by theme, series, hook, length and day, with honest strength labels; updates insights.md for topic-picker. Replaced `engagement-tracker` | ✅ (needs metrics) | [routine](routines/engagement-analyst.md) |
 | IMO program-management pack | _home TBD_ | M&A | Status update, meeting recap, RAID log, kickoff plan, stakeholder comms, exec brief, change plan, integration playbook, retro | 💡 | — |
 
 ## Ideas pipeline
