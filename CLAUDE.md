@@ -50,8 +50,8 @@ Agents rely on `status` and `video`. Never change a note's content to make it fi
 
 ## Skills and agents
 - **Source of truth is GitHub.** Edit the repo, never an uploaded copy in the Claude account.
-- Start from the templates in `Little-Panda-Education/templates/`.
-- Every skill and agent needs `name` and `description` frontmatter; run the repo's `scripts/validate.py` before committing.
+- Start from the templates in Dana-OS [`templates/`](templates/). It's the only copy; other repos link here.
+- Every skill and agent needs `name` and `description` frontmatter. Before committing, run Dana-OS's checker on the repo you changed: `python scripts/validate.py <path-to-repo>` (no path checks Dana-OS itself). Each repo's GitHub check downloads the same checker from here.
 - When you build, rename or retire one, **update [`registry.md`](registry.md) in the same change.**
 
 ## Routines

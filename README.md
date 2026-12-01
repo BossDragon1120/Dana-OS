@@ -8,7 +8,7 @@ Claude is the runtime. GitHub is the source of truth. If something isn't written
 
 | Layer | Where it lives | What it holds |
 |---|---|---|
-| 🧠 **Kernel** | This repo | Map, conventions ([`CLAUDE.md`](CLAUDE.md)), [`registry.md`](registry.md), [`routines/`](routines/) |
+| 🧠 **Kernel** | This repo | Map, conventions ([`CLAUDE.md`](CLAUDE.md)), [`registry.md`](registry.md), [`routines/`](routines/), plus cross-cutting [`skills/`](skills/) and [`agents/`](agents/) |
 | 📦 **Packages** | The domain repos below | Skills, agents, templates, notes, logs |
 | 🪪 **Identity** | Claude memory (profile + preferences) | Who I am and how I like Claude to work |
 | 🗂️ **Apps** | Claude Projects, one per domain | Instructions that point at the right repo (see [`projects.md`](projects.md)) |
@@ -76,6 +76,19 @@ Turning my Claude account from an assistant into this OS:
 - [ ] Rename Claude Projects per [`projects.md`](projects.md) and create Learning Lab
 - [ ] Turn on routines in [`routines/`](routines/)
 - [ ] Archive dormant repos
+
+## Repo layout
+
+```
+CLAUDE.md          how Claude works inside Dana-OS
+registry.md        every skill and agent, wherever it lives
+projects.md        Claude Projects and their instructions
+routines/          scheduled tasks, one file each
+skills/            skills that fit no package repo: skills/<name>/SKILL.md + README.md
+agents/            agents that fit no package repo: agents/<role-name>.md
+templates/         starting points for new skills and agents in every repo (the only copy)
+scripts/validate.py   checks skill and agent frontmatter in every repo (the only copy; each repo's CI downloads it)
+```
 
 ## Principles
 
