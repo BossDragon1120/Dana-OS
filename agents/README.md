@@ -2,7 +2,7 @@
 
 Agents that don't belong to any one package repo. An agent is a **role**: it runs on its own, makes decisions and calls skills.
 
-**Before adding one here:** check [`registry.md`](../registry.md), then the "Where things go" table in [`CLAUDE.md`](../CLAUDE.md). TikTok agents go in Little Panda Education. Only agents that fit no package repo live here.
+**Before adding one here:** check [`registry.md`](../registry.md), then the "Where things go" table in [`CLAUDE.md`](../CLAUDE.md). TikTok agents go in Little Panda Studio. Only agents that fit no package repo live here.
 
 ## Layout
 

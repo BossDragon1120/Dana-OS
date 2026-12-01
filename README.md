@@ -32,34 +32,32 @@ Everything I learn and make is filed under one of five tracks:
 | Repo | Role in the OS | Tracks | Visibility |
 |---|---|---|---|
 | [Dana-OS](https://github.com/BossDragon1120/Dana-OS) | Kernel: map, conventions, registry, routines | All | Public |
-| [Upskilling-and-Subject-Matter-Expertise](https://github.com/BossDragon1120/Upskilling-and-Subject-Matter-Expertise) | **Learn**: course notes, deep dives, glossary | AI, Tech topics, Business | Public |
-| [Book-and-Podcast-Whispers](https://github.com/BossDragon1120/Book-Whispers) ¹ | **Reflect**: monthly book reflections, daily M&A Science notes, idea threads, agent-ideas backlog | M&A, Business | Public |
-| [Little-Panda-Education](https://github.com/BossDragon1120/Little-Panda-Education) | **Teach**: TikTok pipeline (scouts, scripts, slides, video) | All | Public |
+| [Learn-and-Reflect](https://github.com/BossDragon1120/Learn-and-Reflect) | **Learn + Reflect**: notes by content type (courses, meetups, research, books, podcasts, glossary), idea threads, agent-ideas backlog | All | Public |
+| [Little-Panda-Studio](https://github.com/BossDragon1120/Little-Panda-Studio) | **Teach**: the TikTok studio (scouts, scripts, video) and every finished episode | All | Public |
 | [WearAbout-iPhoneApp](https://github.com/BossDragon1120/WearAbout-iPhoneApp) | **Build**: product work | — | Public |
 
-¹ Rename from `Book-Whispers` to `Book-and-Podcast-Whispers` is pending. Links in other repos already use the new name.
+`Book-Whispers` (Book & Podcast Whispers) was merged into Learn-and-Reflect with its history; the old repo gets archived. `Upskilling-and-Subject-Matter-Expertise` was renamed Learn-and-Reflect, and `Little-Panda-Education` Little-Panda-Studio; GitHub redirects the old names.
 
 **To archive** (dormant or duplicate): `ClosetApp` (duplicate of `Closet-App`), `clue`, `curio`, `AI-Native_Integration`. Decide on `Closet-App` separately.
 
 ## How it flows
 
 ```
-   LEARN                      REFLECT                        TEACH
- ┌────────────────────┐    ┌────────────────────────┐    ┌──────────────────────────┐
- │ Upskilling repo    │    │ Book & Podcast Whispers│    │ Little Panda Education   │
- │ courses · topics · │    │ books · podcasts ·     │    │ scouts → scripts →       │
- │ glossary           │    │ threads · agent ideas  │    │ slides → video → post    │
- └─────────┬──────────┘    └───────────┬────────────┘    └────────────▲─────────────┘
-           │   "Teachable moments"     │                              │
-           └───────────────┬───────────┘                              │
-                           └──── learning-notes-intake (agent) ───────┘
-                                        
+   LEARN + REFLECT                                    TEACH
+ ┌──────────────────────────────────────┐          ┌──────────────────────────────┐
+ │ Learn & Reflect                      │          │ Little Panda Studio          │
+ │ courses · meetups · research ·       │ "Teach-  │ scouts → scripts → video     │
+ │ books · podcasts · glossary          │  able    │                              │
+ │ threads · agent ideas                │ moments" │ episodes/  (finished work,   │
+ └──────────────────┬───────────────────┘          │  each with its TikTok link)  │
+                    └── learning-notes-intake ────▶└──────────────┬───────────────┘
+                                                                  └──▶ TikTok
  agent-ideas.md ──▶ registry.md (💡 → 🛠️ → ✅) ──▶ new skills/agents in a package repo
 ```
 
-1. **Learn.** Every course module, deep dive and term gets a note with a standard header.
+1. **Learn.** Every course module, meetup, deep dive and term gets a note with a standard header.
 2. **Reflect.** Books and podcasts get dictated reflections; recurring ideas become threads; practitioner pain points become agent ideas.
-3. **Teach.** Notes marked `status: done` become TikToks.
+3. **Teach.** Notes marked `status: done` become TikToks. Each finished video is filed in `episodes/` with its theme and TikTok link.
 4. **Build.** Agent ideas get promoted in the registry and built as skills or agents in the right repo.
 
 ## Migration status
@@ -67,10 +65,10 @@ Everything I learn and make is filed under one of five tracks:
 Turning my Claude account from an assistant into this OS:
 
 - [x] Kernel repo created
-- [ ] Rename `Book-Whispers` → `Book-and-Podcast-Whispers`
-- [ ] Add a plugin manifest to Book-and-Podcast-Whispers
-- [x] Move `topic-deep-dive-brief` into Upskilling (with plugin manifest)
-- [ ] Move `ma-science` into Book-and-Podcast-Whispers (see [`registry.md`](registry.md))
+- [x] Merge Upskilling and Book & Podcast Whispers into Learn-and-Reflect (one plugin manifest for its skills)
+- [x] Rename Little-Panda-Education → Little-Panda-Studio; every finished video filed in `episodes/`
+- [ ] Archive the old `Book-Whispers` repo
+- [ ] Move `ma-science` into Learn-and-Reflect (see [`registry.md`](registry.md))
 - [ ] Keep account skill copies in sync with GitHub (update via a skill card, or install as a plugin in Claude Code)
 - [x] Review Claude memory: consolidate duplicates, add an OS preference pointing here
 - [ ] Rename Claude Projects per [`projects.md`](projects.md) and create Learning Lab
