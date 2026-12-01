@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Check that every skill and agent has valid frontmatter (name + description)."""
+"""Check that every skill and agent has valid frontmatter (name + description).
+
+This is the only copy of the checker; every repo in Dana-OS uses it.
+Usage: python scripts/validate.py [REPO_PATH]   (defaults to this repo)
+"""
 import pathlib
 import re
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent
 errors = []
 
 

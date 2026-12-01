@@ -86,8 +86,8 @@ projects.md        Claude Projects and their instructions
 routines/          scheduled tasks, one file each
 skills/            skills that fit no package repo: skills/<name>/SKILL.md + README.md
 agents/            agents that fit no package repo: agents/<role-name>.md
-templates/         starting points for new skills and agents
-scripts/validate.py   checks every skill and agent's frontmatter (runs in CI)
+templates/         starting points for new skills and agents in every repo (the only copy)
+scripts/validate.py   checks skill and agent frontmatter in every repo (the only copy; each repo's CI downloads it)
 ```
 
 ## Principles
