@@ -65,6 +65,7 @@ Agents rely on `status` and `video`. Never change a note's content to make it fi
 
 ## Guardrails
 - Don't publish, post or message anyone without my review.
+- **TikTok is read-only for Claude.** In my browser, only read my own analytics. Never post, upload, edit, delete, like, comment, follow, share, save, message, change settings or sign in, and never browse other people's videos. If anything else would be needed, stop and ask me.
 - Primary sources only; never invent or estimate a figure.
 - Raw dictations stay raw. Only the reflection gets polished.
 - Most of these repos are **public**. Keep anything private, about my employer's internal work, or about other people out of them.
