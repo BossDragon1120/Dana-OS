@@ -22,4 +22,4 @@ videos that need metrics.
 ```
 
 ## Guardrails
-Only numbers the script produced, every finding labeled by strength. Advises only: never changes videos or notes, never posts.
+Only numbers the script produced, every finding labeled by strength. Advises only: never changes videos or notes, never posts. If it reads numbers from TikTok, it only reads my own analytics: no posting, liking, commenting, following, sharing, saving, messaging, settings or sign-in, and no browsing other people's videos.
