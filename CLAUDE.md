@@ -27,6 +27,8 @@ Read this before doing anything for me in a Claude session that touches my repos
 | A TikTok skill or agent | Little Panda Studio | `skills/<name>/` or `agents/<name>.md` |
 | A shortlist of video ideas | Little Panda Studio | `ideas/YYYY-MM-DD-picks.md` |
 | A finished video (script, caption, TikTok link) | Little Panda Studio | `episodes/<series>/YYYY-MM-DD-NNN-<slug>.md` |
+| TikTok numbers for my videos | Little Panda Studio | `metrics/YYYY-MM-DD.csv` (one snapshot per reading) |
+| An engagement report | Little Panda Studio | `reports/YYYY-MM-DD-engagement.md`; current findings in `insights.md` |
 | A new skill or agent that fits nowhere | Dana-OS | `skills/` or `agents/`, then add it to the registry |
 | A recurring task | Dana-OS | `routines/<name>.md` |
 
