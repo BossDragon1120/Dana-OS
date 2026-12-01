@@ -16,8 +16,8 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 | `course-explainer-script` | Little Panda | All | Key ideas from a course module | 🛠️ | — |
 | `course-explainer-slides` | Little Panda | All | Course Explainer slides | 🛠️ | — |
 | `tiktok-format` | Little Panda | All | Shared 9:16 layout rules for every slide builder: clear of the search bar at top and caption area at bottom, no wasted space in the middle, no panda | 🛠️ | — |
-| [`book-whisper`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/book-whisper) | Learn & Reflect | Business | Raw book dictation → reflection, threads, reading log | ✅ | ⚠️ not installed |
-| [`podcast-whisper`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/podcast-whisper) | Learn & Reflect | M&A | Raw episode dictation → episode note, agent ideas, listening log | ✅ | ⚠️ not installed |
+| [`book-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/book-polish) | Learn & Reflect | Business | Raw book dictation → reflection, threads, reading log | ✅ | ⚠️ not installed |
+| [`podcast-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/podcast-polish) | Learn & Reflect | M&A | Raw episode dictation → episode note, agent ideas, listening log | ✅ | ⚠️ not installed |
 | `ma-science` | **Account only** → move to Learn & Reflect | M&A | Answers M&A questions from M&A Science transcripts, with episode links | ✅ | ⚠️ uploaded copy, no repo |
 | [`topic-deep-dive-brief`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/topic-deep-dive-brief) | Learn & Reflect | Tech topics | Researched 5–10 page brief on a tech or business topic | ✅ | ⚠️ uploaded copy (delete once the plugin is installed) |
 

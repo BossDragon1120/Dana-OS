@@ -31,7 +31,7 @@ Read this before doing anything for me in a Claude session that touches my repos
 
 ## Naming
 - Files and folders: `kebab-case`. Dated files start with `YYYY-MM-DD` (or `YYYY-MM` for books).
-- Skills: `<series-or-domain>-<job>` (e.g. `deal-decoded-script`, `podcast-whisper`).
+- Skills: `<series-or-domain>-<job>` (e.g. `deal-decoded-script`, `podcast-polish`).
 - Agents: named for the role (e.g. `deal-decoded-scout`, `learning-notes-intake`).
 - M&A and integration skills and agents keep standard M&A terms in their name or description (status update, RAID log, exec brief, dependency mapper, stakeholder comms), even if they also get a character name.
 - Repos: `Title-Case-With-Hyphens`.
