@@ -68,7 +68,6 @@ Turning my Claude account from an assistant into this OS:
 - [x] Merge Upskilling and Book & Podcast Whispers into Learn-and-Reflect (one plugin manifest for its skills)
 - [x] Rename Little-Panda-Education → Little-Panda-Studio; every finished video filed in `episodes/`
 - [ ] Archive the old `Book-Whispers` repo
-- [ ] Move `ma-science` into Learn-and-Reflect (see [`registry.md`](registry.md))
 - [ ] Keep account skill copies in sync with GitHub (update via a skill card, or install as a plugin in Claude Code)
 - [x] Review Claude memory: consolidate duplicates, add an OS preference pointing here
 - [ ] Rename Claude Projects per [`projects.md`](projects.md) and create Learning Lab

@@ -25,7 +25,6 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 | [`meetup-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/meetup-polish) | Learn & Reflect | All | Event notes → meetup note with verified event details, people's private details left out | ✅ | ⚠️ not installed |
 | [`agent-idea-capture`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/agent-idea-capture) | Learn & Reflect | All | Spots agent opportunities in any note (any area) and logs each once in agent-ideas.md: pain, inputs → output, human gate | ✅ | ⚠️ not installed |
 | [`research-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/research-polish) | Learn & Reflect | All | Deep-dive brief + my take → one-page research note, my view kept separate | ✅ | ⚠️ not installed |
-| `ma-science` | **Account only** → move to Learn & Reflect | M&A | Answers M&A questions from M&A Science transcripts, with episode links | ✅ | ⚠️ uploaded copy, no repo |
 | [`topic-deep-dive-brief`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/topic-deep-dive-brief) | Learn & Reflect | Tech topics | Researched 5–10 page brief on a tech or business topic | ✅ | ⚠️ uploaded copy (delete once the plugin is installed) |
 
 ## Agents
