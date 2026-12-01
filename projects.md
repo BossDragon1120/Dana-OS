@@ -8,8 +8,8 @@ Each Project is an "app" on the OS: one per domain, with instructions that point
 
 | Project | Was | Tracks | Repos it uses | Holds |
 |---|---|---|---|---|
-| **Little Panda Studio** | _(unnamed)_ | All | Little Panda Education | Series decisions, video drafts: Deal Decoded, AI Vocab, Course Explainers |
-| **Learning Lab** | _(new)_ | AI, Tech topics, Business | Upskilling, Book & Podcast Whispers | Courses, deep dives (e.g. silicon), books, M&A Science |
+| **Little Panda Studio** | _(unnamed)_ | All | Little Panda Studio | Series decisions, video drafts: Deal Decoded, AI Vocab, Course Explainers |
+| **Learning Lab** | _(new)_ | AI, Tech topics, Business, M&A | Learn & Reflect | Courses, meetups, deep dives (e.g. silicon), books, M&A Science |
 | **WearAbout** | Fit check App | — | WearAbout-iPhoneApp | Product decisions, beta testing, App Store |
 | **The Agentic IMO** | The Agentic IMO | M&A | _TBD_ | Agentic IMO site, integration philosophy, IMO agent pack |
 

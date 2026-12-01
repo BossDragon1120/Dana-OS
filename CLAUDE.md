@@ -17,13 +17,15 @@ Read this before doing anything for me in a Claude session that touches my repos
 
 | If it's… | It goes in… | Path |
 |---|---|---|
-| Course module notes | Upskilling | `courses/<course>/NN-<module>.md` |
-| A self-directed deep dive | Upskilling | `topics/<ai\|tech\|business>/<slug>.md` |
-| A term to define | Upskilling | `glossary/<term>.md` |
-| A book reflection | Book & Podcast Whispers | `books/YYYY-MM-<book-slug>/` |
-| A podcast episode note | Book & Podcast Whispers | `podcasts/<show>/YYYY-MM-DD-<episode>.md` |
-| An idea for an agent | Book & Podcast Whispers | a row in `agent-ideas.md` |
-| A TikTok skill or agent | Little Panda Education | `skills/<name>/` or `agents/<name>.md` |
+| Course module notes | Learn & Reflect | `courses/<course>/NN-<module>.md` |
+| Meetup notes | Learn & Reflect | `meetups/YYYY-MM-DD-<event>.md` |
+| A self-directed deep dive | Learn & Reflect | `research/<ai\|tech\|business>/<slug>.md` |
+| A term to define | Learn & Reflect | `glossary/<term>.md` |
+| A book reflection | Learn & Reflect | `books/YYYY-MM-<book-slug>/` |
+| A podcast episode note | Learn & Reflect | `podcasts/<show>/YYYY-MM-DD-<episode>.md` |
+| An idea for an agent | Learn & Reflect | a row in `agent-ideas.md` |
+| A TikTok skill or agent | Little Panda Studio | `skills/<name>/` or `agents/<name>.md` |
+| A finished video (script, caption, TikTok link) | Little Panda Studio | `episodes/<series>/YYYY-MM-DD-NNN-<slug>.md` |
 | A new skill or agent that fits nowhere | Dana-OS | `skills/` or `agents/`, then add it to the registry |
 | A recurring task | Dana-OS | `routines/<name>.md` |
 
@@ -35,16 +37,16 @@ Read this before doing anything for me in a Claude session that touches my repos
 - Repos: `Title-Case-With-Hyphens`.
 
 ## Note headers
-Every note in Upskilling and Book & Podcast Whispers starts with:
+Every note in Learn & Reflect starts with:
 
 ```yaml
-type: course-module | topic | term | reflection | episode
+type: course-module | meetup | research | term | reflection | episode
 subject: ai | tech | business | m&a
 status: draft | done
 video: none | idea | scripted | posted
 ```
 
-Each repo's `templates/` folder has the full header; use it as written.
+Learn & Reflect's `templates/` folder has one template per note type with the full header; use it as written.
 
 Agents rely on `status` and `video`. Never change a note's content to make it fit a video; only update the `video` field.
 

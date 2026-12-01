@@ -2,7 +2,7 @@
 
 Skills that don't belong to any one package repo. A skill holds a **format**: how a specific kind of output is shaped and checked.
 
-**Before adding one here:** check [`registry.md`](../registry.md), then the "Where things go" table in [`CLAUDE.md`](../CLAUDE.md). TikTok skills go in Little Panda Education, notes skills in Upskilling or Book & Podcast Whispers. Only skills that fit none of them live here.
+**Before adding one here:** check [`registry.md`](../registry.md), then the "Where things go" table in [`CLAUDE.md`](../CLAUDE.md). TikTok skills go in Little Panda Studio, notes skills in Learn & Reflect. Only skills that fit none of them live here.
 
 ## Layout
 
