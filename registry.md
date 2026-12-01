@@ -14,6 +14,7 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 | `ai-vocab-script` | Little Panda | AI | One AI term per video, plain language | 🛠️ | — |
 | `ai-vocab-slides` | Little Panda | AI | AI Vocab slides, Golden Gate Bridge photography | 🛠️ | — |
 | [`course-explainer-video`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/course-explainer-video) | Little Panda | All | Silent 1080×1920 explainer from notes: frosted panel, one animated diagram per idea | ✅ | ⚠️ not installed |
+| [`explainer-carousel`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/explainer-carousel) | Little Panda | All | Swipe format: 5–8 still slides (1080×1920) in the Course Explainer look, hook cover to closing ask, no voiceover | ✅ | ⚠️ not installed |
 | [`engagement-report`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/engagement-report) | Little Panda | All | Tested script that joins TikTok metrics with episode headers and cuts engagement by any field | ✅ | ⚠️ not installed |
 | [`tiktok-hook`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/tiktok-hook) | Little Panda | All | 2–3 hook options per idea (spoken line + on-screen text), checked for truth and payoff, one recommended | ✅ | ⚠️ not installed |
 | `course-explainer-script` | Little Panda | All | Key ideas from a course module | 🛠️ | — |
