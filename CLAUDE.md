@@ -17,18 +17,20 @@ Read this before doing anything for me in a Claude session that touches my repos
 
 | If it's… | It goes in… | Path |
 |---|---|---|
-| Course module notes | Learn & Reflect | `courses/<course>/NN-<module>.md` |
-| Meetup notes | Learn & Reflect | `meetups/YYYY-MM-DD-<event>.md` |
-| A self-directed deep dive | Learn & Reflect | `research/<ai\|tech\|business>/<slug>.md` |
-| A term to define | Learn & Reflect | `glossary/<term>.md` |
-| A book reflection | Learn & Reflect | `books/YYYY-MM-<book-slug>/` |
-| A podcast episode note | Learn & Reflect | `podcasts/<show>/YYYY-MM-DD-<episode>.md` |
-| An idea for an agent | Learn & Reflect | a row in `agent-ideas.md` |
-| A TikTok skill or agent | Little Panda Studio | `skills/<name>/` or `agents/<name>.md` |
+| Course module notes | Field Notes | `courses/<course>/NN-<module>.md` |
+| Meetup notes | Field Notes | `meetups/YYYY-MM-DD-<event>.md` |
+| A self-directed deep dive | Field Notes | `research/<ai\|tech\|business>/<slug>.md` |
+| A term to define | Field Notes | `glossary/<term>.md` |
+| A book reflection | Field Notes | `books/YYYY-MM-<book-slug>/` |
+| A podcast episode note | Field Notes | `podcasts/<show>/YYYY-MM-DD-<episode>.md` |
+| An idea for an agent | Field Notes | a row in `agent-ideas.md` |
+| A TikTok skill or agent (used by any account) | Little Panda Studio | `skills/<name>/` or `agents/<name>.md` |
+| A Deal Decoded-only skill or agent | Deal-Decoded | `skills/<name>/` or `agents/<name>.md` |
+| An applied-AI agent, skill or prompt (not TikTok) | Applied-AI | `agents/<name>.md`, `skills/<name>/` or `prompts/<name>.md` |
 | A shortlist of video ideas | Little Panda Studio | `ideas/YYYY-MM-DD-picks.md` |
-| A finished video (script, caption, TikTok link) | Little Panda Studio | `episodes/<series>/YYYY-MM-DD-NNN-<slug>.md` |
-| TikTok numbers for my videos | Little Panda Studio | `metrics/YYYY-MM-DD.csv` (one snapshot per reading) |
-| An engagement report | Little Panda Studio | `reports/YYYY-MM-DD-engagement.md`; current findings in `insights.md` |
+| A finished video (script, caption, TikTok link) | Little Panda Studio, or Deal-Decoded for Deal Decoded | `episodes/<series>/YYYY-MM-DD-NNN-<slug>.md` |
+| TikTok numbers for my videos | The account's repo (Little Panda Studio or Deal-Decoded) | `metrics/YYYY-MM-DD.csv` (one snapshot per reading) |
+| An engagement report | The account's repo | `reports/YYYY-MM-DD-engagement.md`; current findings in `insights.md` |
 | A new skill or agent that fits nowhere | Dana-OS | `skills/` or `agents/`, then add it to the registry |
 | A recurring task | Dana-OS | `routines/<name>.md` |
 
@@ -40,7 +42,7 @@ Read this before doing anything for me in a Claude session that touches my repos
 - Repos: `Title-Case-With-Hyphens`.
 
 ## Note headers
-Every note in Learn & Reflect starts with:
+Every note in Field Notes starts with:
 
 ```yaml
 type: course-module | meetup | research | term | reflection | episode
@@ -49,7 +51,7 @@ status: draft | done
 video: none | idea | scripted | posted
 ```
 
-Learn & Reflect's `templates/` folder has one template per note type with the full header; use it as written.
+Field Notes' `templates/` folder has one template per note type with the full header; use it as written.
 
 Agents rely on `status` and `video`. Never change a note's content to make it fit a video; only update the `video` field.
 
