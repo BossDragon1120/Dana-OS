@@ -32,11 +32,10 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 
 | Agent | Repo | Track | What it does | Status | Runs as |
 |---|---|---|---|---|---|
-| [`deal-decoded-scout`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/deal-decoded-scout.md) | Little Panda | M&A | Finds new $1B+ deals each weekday, scripts and renders up to 2 | 🔁 | [routine](routines/deal-decoded-scout.md) |
-| [`topic-picker`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/topic-picker.md) | Little Panda | All | Suggests the 3–5 best video ideas from finished notes, with hooks; makes only the ones I pick. Replaced `learning-notes-intake` | ✅ (waiting on notes) | [routine](routines/topic-picker.md) |
-| [`video-producer`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/video-producer.md) | Little Panda | All | From an idea I picked to a filed episode: hook, render, my voiceover, final MP4, episode file. Replaced `video-assembler` | ✅ | On request |
+| [`deal-decoded`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/deal-decoded/agents/deal-decoded.md) | Little Panda | M&A | Finds new deals each weekday, scripts and renders up to 2. Renamed from `deal-decoded-scout` | 🔁 | [routine](routines/deal-decoded.md) |
+| [`video-producer`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/shared/agents/video-producer.md) | Little Panda | All | From an idea I picked to a filed episode: hook, render, my voiceover, final MP4, episode file. Replaced `video-assembler` | ✅ | On request |
 | `tiktok-poster` | Little Panda | All | Posts approved videos | 💡 | — |
-| [`engagement-analyst`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/engagement-analyst.md) | Little Panda | All | Weekly: what's working by theme, series, hook, length and day, with honest strength labels; updates insights.md for topic-picker. Replaced `engagement-tracker` | ✅ (needs metrics) | [routine](routines/engagement-analyst.md) |
+| [`engagement-analyst`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/shared/agents/engagement-analyst.md) | Little Panda | All | Weekly: what's working by theme, series, hook, length and day, with honest strength labels; updates insights.md. Replaced `engagement-tracker` | ✅ (needs metrics) | [routine](routines/engagement-analyst.md) |
 | IMO program-management pack | _home TBD_ | M&A | Status update, meeting recap, RAID log, kickoff plan, stakeholder comms, exec brief, change plan, integration playbook, retro | 💡 | — |
 
 ## Ideas pipeline

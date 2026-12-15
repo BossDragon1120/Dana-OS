@@ -6,9 +6,8 @@ Change the file first, then update the scheduled task.
 
 | Routine | Schedule (Pacific) | Track | Status |
 |---|---|---|---|
-| [`deal-decoded-scout`](deal-decoded-scout.md) | Weekdays, morning | M&A | 🔁 Running |
+| [`deal-decoded`](deal-decoded.md) | Weekdays, morning | M&A | 🔁 Running |
 | [`daily-podcast`](daily-podcast.md) | Daily, morning | M&A | 💡 Proposed |
-| [`topic-picker`](topic-picker.md) | Weekly, Sunday | All | 💡 Proposed |
 | [`engagement-analyst`](engagement-analyst.md) | Weekly, Monday | All | 💡 Proposed |
 
 ## Every routine file has
