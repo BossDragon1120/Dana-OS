@@ -10,7 +10,7 @@
 
 ## Outputs
 - `reports/YYYY-MM-DD-engagement.md`: headline, what's working, what isn't, too early to tell, try next
-- `insights.md` rewritten with current findings, which topic-picker reads
+- `insights.md` rewritten with current findings, which I and the video-producer read
 - One message to me with the headline and anything I need to add
 
 ## Prompt
