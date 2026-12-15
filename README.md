@@ -32,11 +32,15 @@ Everything I learn and make is filed under one of five tracks:
 | Repo | Role in the OS | Tracks | Visibility |
 |---|---|---|---|
 | [Dana-OS](https://github.com/BossDragon1120/Dana-OS) | Kernel: map, conventions, registry, routines | All | Public |
-| [Learn-and-Reflect](https://github.com/BossDragon1120/Learn-and-Reflect) | **Learn + Reflect**: notes by content type (courses, meetups, research, books, podcasts, glossary), idea threads, agent-ideas backlog | All | Public |
-| [Little-Panda-Studio](https://github.com/BossDragon1120/Little-Panda-Studio) | **Teach**: the TikTok studio (scouts, scripts, video) and every finished episode | All | Public |
-| [WearAbout-iPhoneApp](https://github.com/BossDragon1120/WearAbout-iPhoneApp) | **Build**: product work | — | Public |
+| [Field-Notes](https://github.com/BossDragon1120/Field-Notes) | **Learn + Reflect** (portfolio): notes by content type (courses, meetups, research, books, podcasts, glossary), idea threads, agent-ideas backlog | All | Public |
+| [Little-Panda-Studio](https://github.com/BossDragon1120/Little-Panda-Studio) | **Teach** (portfolio): the AI TikTok account, plus the studio toolkit every account uses (hooks, carousels, explainer videos, producer, analyst) | AI, Tech, Business | Public |
+| [Deal-Decoded](https://github.com/BossDragon1120/Deal-Decoded) | **Teach** (portfolio): the M&A TikTok series: deal-finding agent, script and video skills, episodes and numbers | M&A | Public |
+| [Applied-AI](https://github.com/BossDragon1120/Applied-AI) | **Build** (portfolio): AI agents, skills and prompts I build for real work | AI | Public |
+| [wearabout](https://github.com/BossDragon1120/wearabout) | **Build** (portfolio): the WearAbout iPhone app and its site | — | Public |
 
-`Book-Whispers` (Book & Podcast Whispers) was merged into Learn-and-Reflect with its history; the old repo gets archived. `Upskilling-and-Subject-Matter-Expertise` was renamed Learn-and-Reflect, and `Little-Panda-Education` Little-Panda-Studio; GitHub redirects the old names.
+Every portfolio repo uses the same top-level names where they apply: `agents/`, `skills/`, `prompts/`, `templates/`, `assets/`, plus its own content folders (`episodes/`, `metrics/`, notes by type). wearabout is app code and keeps its own layout.
+
+`Book-Whispers` (Book & Podcast Whispers) was merged into Field-Notes with its history; the old repo gets archived. `Upskilling-and-Subject-Matter-Expertise` was renamed Learn-and-Reflect and then Field-Notes, and `Little-Panda-Education` Little-Panda-Studio; GitHub redirects the old names. Deal Decoded moved out of Little-Panda-Studio into its own repo on 2026-12-14.
 
 **To archive** (dormant or duplicate): `ClosetApp` (duplicate of `Closet-App`), `clue`, `curio`, `AI-Native_Integration`. Decide on `Closet-App` separately.
 
@@ -45,8 +49,8 @@ Everything I learn and make is filed under one of five tracks:
 ```
    LEARN + REFLECT                                    TEACH
  ┌──────────────────────────────────────┐          ┌──────────────────────────────┐
- │ Learn & Reflect                      │          │ Little Panda Studio          │
- │ courses · meetups · research ·       │ "Teach-  │ scouts → scripts → video     │
+ │ Field Notes                          │          │ Little Panda · Deal Decoded  │
+ │ courses · meetups · research ·       │ "Teach-  │ agents → scripts → video     │
  │ books · podcasts · glossary          │  able    │                              │
  │ threads · agent ideas                │ moments" │ episodes/  (finished work,   │
  └──────────────────┬───────────────────┘          │  each with its TikTok link)  │
@@ -65,7 +69,7 @@ Everything I learn and make is filed under one of five tracks:
 Turning my Claude account from an assistant into this OS:
 
 - [x] Kernel repo created
-- [x] Merge Upskilling and Book & Podcast Whispers into Learn-and-Reflect (one plugin manifest for its skills)
+- [x] Merge Upskilling and Book & Podcast Whispers into Field-Notes (one plugin manifest for its skills)
 - [x] Rename Little-Panda-Education → Little-Panda-Studio; every finished video filed in `episodes/`
 - [ ] Archive the old `Book-Whispers` repo
 - [ ] Keep account skill copies in sync with GitHub (update via a skill card, or install as a plugin in Claude Code)

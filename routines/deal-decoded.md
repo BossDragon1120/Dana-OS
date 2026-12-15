@@ -3,7 +3,7 @@
 **Schedule:** weekdays, morning (Pacific)
 **Track:** M&A
 **Status:** 🔁 running
-**Runs:** the [`deal-decoded`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/deal-decoded/agents/deal-decoded.md) agent
+**Runs:** the [`deal-decoded`](https://github.com/BossDragon1120/Deal-Decoded/blob/main/agents/deal-decoded.md) agent
 
 ## Inputs
 - M&A announcements since the previous weekday (8-Ks, press releases)
@@ -16,8 +16,8 @@
 
 ## Prompt
 ```
-Run the deal-decoded agent from github.com/BossDragon1120/Little-Panda-Studio
-(deal-decoded/agents/deal-decoded.md). Follow it exactly, using the deal-decoded-script and
+Run the deal-decoded agent from github.com/BossDragon1120/Deal-Decoded
+(agents/deal-decoded.md). Follow it exactly, using the deal-decoded-script and
 deal-decoded-video skills from the same repo. Send me one summary message when done.
 ```
 

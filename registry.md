@@ -9,8 +9,8 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 
 | Skill | Repo | Track | What it does | Status | Installed |
 |---|---|---|---|---|---|
-| [`deal-decoded-script`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/deal-decoded-script) | Little Panda | M&A | 75–90 s talk track, deal card, caption, sources for a $1B+ deal | ✅ | ⚠️ not installed |
-| [`deal-decoded-video`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/deal-decoded-video) | Little Panda | M&A | Silent 1080×1920 MP4 in navy and lime, timed to the script | ✅ | ⚠️ uploaded copy (may drift) |
+| [`deal-decoded-script`](https://github.com/BossDragon1120/Deal-Decoded/tree/main/skills/deal-decoded-script) | Deal Decoded | M&A | 75–90 s talk track, deal card, caption, sources for a $1B+ deal | ✅ | ⚠️ not installed |
+| [`deal-decoded-video`](https://github.com/BossDragon1120/Deal-Decoded/tree/main/skills/deal-decoded-video) | Deal Decoded | M&A | Silent 1080×1920 MP4 in navy and lime, timed to the script | ✅ | ⚠️ uploaded copy (may drift) |
 | `ai-vocab-script` | Little Panda | AI | One AI term per video, plain language | 🛠️ | — |
 | `ai-vocab-slides` | Little Panda | AI | AI Vocab slides, Golden Gate Bridge photography | 🛠️ | — |
 | [`course-explainer-video`](https://github.com/BossDragon1120/Little-Panda-Studio/tree/main/skills/course-explainer-video) | Little Panda | All | Silent 1080×1920 explainer from notes: frosted panel, one animated diagram per idea | ✅ | ⚠️ not installed |
@@ -20,27 +20,27 @@ Every skill and agent in the OS, wherever it lives. **Check here before building
 | `course-explainer-script` | Little Panda | All | Key ideas from a course module | 🛠️ | — |
 | `course-explainer-slides` | Little Panda | All | Course Explainer slides | 🛠️ | — |
 | `tiktok-format` | Little Panda | All | Shared 9:16 layout rules for every slide builder: clear of the search bar at top and caption area at bottom, no wasted space in the middle, no panda | 🛠️ | — |
-| [`book-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/book-polish) | Learn & Reflect | Business | Raw book dictation → reflection, threads, reading log | ✅ | ⚠️ not installed |
-| [`podcast-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/podcast-polish) | Learn & Reflect | M&A | Raw episode dictation → episode note, agent ideas, listening log | ✅ | ⚠️ not installed |
-| [`course-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/course-polish) | Learn & Reflect | All | Course module notes → module note, glossary terms, course index | ✅ | ⚠️ not installed |
-| [`meetup-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/meetup-polish) | Learn & Reflect | All | Event notes → meetup note with verified event details, people's private details left out | ✅ | ⚠️ not installed |
-| [`agent-idea-capture`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/agent-idea-capture) | Learn & Reflect | All | Spots agent opportunities in any note (any area) and logs each once in agent-ideas.md: pain, inputs → output, human gate | ✅ | ⚠️ not installed |
-| [`research-polish`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/research-polish) | Learn & Reflect | All | Deep-dive brief + my take → one-page research note, my view kept separate | ✅ | ⚠️ not installed |
-| [`topic-deep-dive-brief`](https://github.com/BossDragon1120/Learn-and-Reflect/tree/main/skills/topic-deep-dive-brief) | Learn & Reflect | Tech topics | Researched 5–10 page brief on a tech or business topic | ✅ | ⚠️ uploaded copy (delete once the plugin is installed) |
+| [`book-polish`](https://github.com/BossDragon1120/Field-Notes/tree/main/skills/book-polish) | Field Notes | Business | Raw book dictation → reflection, threads, reading log | ✅ | ⚠️ not installed |
+| [`podcast-polish`](https://github.com/BossDragon1120/Field-Notes/tree/main/skills/podcast-polish) | Field Notes | M&A | Raw episode dictation → episode note, agent ideas, listening log | ✅ | ⚠️ not installed |
+| [`course-polish`](https://github.com/BossDragon1120/Field-Notes/tree/main/skills/course-polish) | Field Notes | All | Course module notes → module note, glossary terms, course index | ✅ | ⚠️ not installed |
+| [`meetup-polish`](https://github.com/BossDragon1120/Field-Notes/tree/main/skills/meetup-polish) | Field Notes | All | Event notes → meetup note with verified event details, people's private details left out | ✅ | ⚠️ not installed |
+| [`agent-idea-capture`](https://github.com/BossDragon1120/Field-Notes/tree/main/skills/agent-idea-capture) | Field Notes | All | Spots agent opportunities in any note (any area) and logs each once in agent-ideas.md: pain, inputs → output, human gate | ✅ | ⚠️ not installed |
+| [`research-polish`](https://github.com/BossDragon1120/Field-Notes/tree/main/skills/research-polish) | Field Notes | All | Deep-dive brief + my take → one-page research note, my view kept separate | ✅ | ⚠️ not installed |
+| [`topic-deep-dive-brief`](https://github.com/BossDragon1120/Field-Notes/tree/main/skills/topic-deep-dive-brief) | Field Notes | Tech topics | Researched 5–10 page brief on a tech or business topic | ✅ | ⚠️ uploaded copy (delete once the plugin is installed) |
 
 ## Agents
 
 | Agent | Repo | Track | What it does | Status | Runs as |
 |---|---|---|---|---|---|
-| [`deal-decoded`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/deal-decoded/agents/deal-decoded.md) | Little Panda | M&A | Finds new deals each weekday, scripts and renders up to 2. Renamed from `deal-decoded-scout` | 🔁 | [routine](routines/deal-decoded.md) |
-| [`video-producer`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/shared/agents/video-producer.md) | Little Panda | All | From an idea I picked to a filed episode: hook, render, my voiceover, final MP4, episode file. Replaced `video-assembler` | ✅ | On request |
+| [`deal-decoded`](https://github.com/BossDragon1120/Deal-Decoded/blob/main/agents/deal-decoded.md) | Deal Decoded | M&A | Finds new deals each weekday, scripts and renders up to 2. Renamed from `deal-decoded-scout` | 🔁 | [routine](routines/deal-decoded.md) |
+| [`video-producer`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/video-producer.md) | Little Panda | All | From an idea I picked to a filed episode: hook, render, my voiceover, final MP4, episode file. Replaced `video-assembler` | ✅ | On request |
 | `tiktok-poster` | Little Panda | All | Posts approved videos | 💡 | — |
-| [`engagement-analyst`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/shared/agents/engagement-analyst.md) | Little Panda | All | Weekly: what's working by theme, series, hook, length and day, with honest strength labels; updates insights.md. Replaced `engagement-tracker` | ✅ (needs metrics) | [routine](routines/engagement-analyst.md) |
+| [`engagement-analyst`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/engagement-analyst.md) | Little Panda | All | Weekly: what's working by theme, series, hook, length and day, with honest strength labels; updates insights.md. Replaced `engagement-tracker` | ✅ (needs metrics) | [routine](routines/engagement-analyst.md) |
 | IMO program-management pack | _home TBD_ | M&A | Status update, meeting recap, RAID log, kickoff plan, stakeholder comms, exec brief, change plan, integration playbook, retro | 💡 | — |
 
 ## Ideas pipeline
 
-New agent ideas start in [`agent-ideas.md`](https://github.com/BossDragon1120/Learn-and-Reflect/blob/main/agent-ideas.md) in Learn & Reflect, captured from every kind of note by the `agent-idea-capture` skill and linked to the note they came from. Any area counts, not only M&A. When one moves to 🛠️, add a row above with the repo it will live in.
+New agent ideas start in [`agent-ideas.md`](https://github.com/BossDragon1120/Field-Notes/blob/main/agent-ideas.md) in Field Notes, captured from every kind of note by the `agent-idea-capture` skill and linked to the note they came from. Any area counts, not only M&A. When one moves to 🛠️, add a row above with the repo it will live in.
 
 Also on the list:
 - Example agents and subagents for different use cases (after the agentic AI course)

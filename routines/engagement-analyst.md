@@ -6,7 +6,7 @@
 **Runs:** the [`engagement-analyst`](https://github.com/BossDragon1120/Little-Panda-Studio/blob/main/agents/engagement-analyst.md) agent
 
 ## Inputs
-- Little-Panda-Studio: `metrics/*.csv` (TikTok numbers per video) and `episodes/` headers (theme, series, hook pattern, length, posted date)
+- Little-Panda-Studio and Deal-Decoded: `metrics/*.csv` (TikTok numbers per video) and `episodes/` headers (theme, series, hook pattern, length, posted date)
 
 ## Outputs
 - `reports/YYYY-MM-DD-engagement.md`: headline, what's working, what isn't, too early to tell, try next
